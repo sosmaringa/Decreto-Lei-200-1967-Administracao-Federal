@@ -1,5 +1,7 @@
 # Decreto-Lei nº 200, de 1967 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Decreto-Lei nº 200, de 25 de fevereiro de 1967 (dispõe sobre a organização da Administração Federal, estabelece diretrizes para a Reforma Administrativa e dá outras providências) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Decreto-Lei-200-1967-Administracao-Federal/
